@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yelarts</title>
-  <meta name="description" content="Yelarts makes games and software.">
+  <meta name="description" content="Yelarts LLC makes games and software, including Sudoku Zone.">
   <meta name="theme-color" content="#16130c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
@@ -59,9 +59,15 @@
       line-height: 1.35;
     }
 
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1.75rem;
+    }
+
     a {
       display: inline-block;
-      margin-top: 1.75rem;
       color: var(--yell);
       font-family: "Segoe UI", Helvetica, Arial, sans-serif;
       font-size: 1rem;
@@ -71,6 +77,13 @@
     }
 
     a:hover { color: var(--paper); }
+
+    .copy {
+      margin-top: 1.75rem;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.85rem;
+      color: var(--quiet);
+    }
 
     @media (min-width: 700px) {
       main { padding: 4rem 7vw 4.5rem; }
@@ -82,8 +95,12 @@
   <main>
     <img class="logo" src="yelarts-logo-v1.png" alt="Yelarts">
     <div class="mark" aria-hidden="true"></div>
-    <p>Games and software. A game is on the way.</p>
-    <a href="mailto:nick@yelarts.com">nick@yelarts.com</a>
+    <p>Games and software.</p>
+    <div class="links">
+      <a href="sudoku-zone/">Sudoku Zone</a>
+      <a href="mailto:nick@yelarts.com">nick@yelarts.com</a>
+    </div>
+    <p class="copy">&copy; 2026 Yelarts LLC</p>
   </main>
 </body>
 </html>
